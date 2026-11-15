@@ -1,0 +1,142 @@
+[
+  {
+    "out": "img/valid-long.png",
+    "prompt": "npx tsx src/main.ts 'a+b*(c*cos(t-a*x)-d*sin(t+a*x)/(4.81*k-q*t))/(d*cos(t+a*y/f1(5.616*x-t))+c*sin(t-a*y*(u-v*i)))'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "a+b*(c*cos(t-a*x)-d*sin(t+a*x)/(4.81*k-q*t))/(d*cos(t+a*y/f1(5.616*x-t))+c*sin(t-a*y*(u-v*i)))"
+    ]
+  },
+  {
+    "out": "img/valid-trace.png",
+    "prompt": "npx tsx src/main.ts --trace '-(x + 0x1F) * max(a, b, 0b101) / .5 - rand()'",
+    "argv": ["npx", "tsx", "src/main.ts", "--trace", "-(x + 0x1F) * max(a, b, 0b101) / .5 - rand()"]
+  },
+  {
+    "out": "img/teacher-1.png",
+    "prompt": "npx tsx src/main.ts 'a-+(t*5.81.8 - ))/'",
+    "argv": ["npx", "tsx", "src/main.ts", "a-+(t*5.81.8 - ))/"]
+  },
+  {
+    "out": "img/teacher-2.png",
+    "prompt": "npx tsx src/main.ts '-a ++ b - 2v*func((t+2 -, sin(x/*2.01.2), )/8(-)**'",
+    "argv": ["npx", "tsx", "src/main.ts", "-a ++ b - 2v*func((t+2 -, sin(x/*2.01.2), )/8(-)**"]
+  },
+  {
+    "out": "img/single-1.png",
+    "prompt": "npx tsx src/main.ts '*a + nb -'",
+    "argv": ["npx", "tsx", "src/main.ts", "*a + nb -"]
+  },
+  {
+    "out": "img/single-2.png",
+    "prompt": "npx tsx src/main.ts 'a ++ nb /* k -+/ g'",
+    "argv": ["npx", "tsx", "src/main.ts", "a ++ nb /* k -+/ g"]
+  },
+  {
+    "out": "img/single-3.png",
+    "prompt": "npx tsx src/main.ts 'a^b$c - d#h + q%t + !b&(z|t)'",
+    "argv": ["npx", "tsx", "src/main.ts", "a^b$c - d#h + q%t + !b&(z|t)"]
+  },
+  {
+    "out": "img/single-4.png",
+    "prompt": "npx tsx src/main.ts 'x + var1 + var_2 + _var_3 + var#4 + var!5 + 6var_ + $7 + ?8'",
+    "argv": ["npx", "tsx", "src/main.ts", "x + var1 + var_2 + _var_3 + var#4 + var!5 + 6var_ + $7 + ?8"]
+  },
+  {
+    "out": "img/single-5.png",
+    "prompt": "npx tsx src/main.ts '125 + 2nb - 0xAB * 0x0R + 0b010 * 0b20 + ABh * 0Rh + 010b*20b'",
+    "argv": ["npx", "tsx", "src/main.ts", "125 + 2nb - 0xAB * 0x0R + 0b010 * 0b20 + ABh * 0Rh + 010b*20b"]
+  },
+  {
+    "out": "img/single-6.png",
+    "prompt": "npx tsx src/main.ts '0.71/0.72.3 + .3 + 127.0.0.1*8. + 6.07ab - 9f.89hgt'",
+    "argv": ["npx", "tsx", "src/main.ts", "0.71/0.72.3 + .3 + 127.0.0.1*8. + 6.07ab - 9f.89hgt"]
+  },
+  {
+    "out": "img/single-7.png",
+    "prompt": "npx tsx src/main.ts ')a+b( -(g+h)(g-k))*()) + (-b(t-2*x*(5) + A[7][2-x]'",
+    "argv": ["npx", "tsx", "src/main.ts", ")a+b( -(g+h)(g-k))*()) + (-b(t-2*x*(5) + A[7][2-x]"]
+  },
+  {
+    "out": "img/single-8.png",
+    "prompt": "npx tsx src/main.ts '2(t) - f2(t) + g()/h(2, )*func(-t/q, f(4-t), -(x+2)*(y-2))'",
+    "argv": ["npx", "tsx", "src/main.ts", "2(t) - f2(t) + g()/h(2, )*func(-t/q, f(4-t), -(x+2)*(y-2))"]
+  },
+  {
+    "out": "img/general-1.png",
+    "prompt": "npx tsx src/main.ts '/a*b**c + m)*a*b + a*c - a*smn(j*k/m + m'",
+    "argv": ["npx", "tsx", "src/main.ts", "/a*b**c + m)*a*b + a*c - a*smn(j*k/m + m"]
+  },
+  {
+    "out": "img/general-2.png",
+    "prompt": "npx tsx src/main.ts '-cos(-&t))/(*(*f)(127.0.0.1, \"/dev/null\", (t==0)?4more_errors:b^2) - .5'",
+    "argv": ["npx", "tsx", "src/main.ts", "-cos(-&t))/(*(*f)(127.0.0.1, \"/dev/null\", (t==0)?4more_errors:b^2) - .5"]
+  },
+  {
+    "out": "img/general-3.png",
+    "prompt": "npx tsx src/main.ts '//(*0)- an*0p(a+b)-1.000.5//6(*f(-b, 1.8-0*(2-6) %1 + (++a)/(6x^2+4x-1) + d/dt*(smn(at+q)/(4cos(at)-ht^2)'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "//(*0)- an*0p(a+b)-1.000.5//6(*f(-b, 1.8-0*(2-6) %1 + (++a)/(6x^2+4x-1) + d/dt*(smn(at+q)/(4cos(at)-ht^2)"
+    ]
+  },
+  {
+    "out": "img/general-4.png",
+    "prompt": "npx tsx src/main.ts '-(-5x((int*)exp())/t - 3.14.15k/(2x^2-5x-1)*y - A[N*(i++)+j]'",
+    "argv": ["npx", "tsx", "src/main.ts", "-(-5x((int*)exp())/t - 3.14.15k/(2x^2-5x-1)*y - A[N*(i++)+j]"]
+  },
+  {
+    "out": "img/general-5.png",
+    "prompt": "npx tsx src/main.ts '-(-exp(3et/4.0.2, 2i-1)/L + )((void*)*f()) + ((i++) + (++i/(i--))/k//) + 6.000.500.5'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "-(-exp(3et/4.0.2, 2i-1)/L + )((void*)*f()) + ((i++) + (++i/(i--))/k//) + 6.000.500.5"
+    ]
+  },
+  {
+    "out": "img/general-6.png",
+    "prompt": "npx tsx src/main.ts '**f(*k, -p+1, ))2.1.1 + 1.8q((-5x ++ i)'",
+    "argv": ["npx", "tsx", "src/main.ts", "**f(*k, -p+1, ))2.1.1 + 1.8q((-5x ++ i)"]
+  },
+  {
+    "out": "img/general-7.png",
+    "prompt": "npx tsx src/main.ts '/.1(2x^2-5x+7)-(-i)+ (j++)/0 - )(*f)(2, 7-x, )/q + send(-(2x+7)/A[j, i], 127.0.0.1 ) + )/'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "/.1(2x^2-5x+7)-(-i)+ (j++)/0 - )(*f)(2, 7-x, )/q + send(-(2x+7)/A[j, i], 127.0.0.1 ) + )/"
+    ]
+  },
+  {
+    "out": "img/general-8.png",
+    "prompt": "npx tsx src/main.ts '*101*1#(t-q)(t+q)//dt - (int*)f(8t, -(k/h)A[i+6.]), exp(), ))(t-k*8.00.1/.0'",
+    "argv": ["npx", "tsx", "src/main.ts", "*101*1#(t-q)(t+q)//dt - (int*)f(8t, -(k/h)A[i+6.]), exp(), ))(t-k*8.00.1/.0"]
+  },
+  {
+    "out": "img/edge-empty.png",
+    "prompt": "npx tsx src/main.ts '' '()' 'f()' 'f(a,)' '(a,b)'",
+    "argv": ["npx", "tsx", "src/main.ts", "", "()", "f()", "f(a,)", "(a,b)"]
+  },
+  {
+    "out": "img/edge-brackets.png",
+    "prompt": "npx tsx src/main.ts '((a)' '(a))' '(a)(b)' '2(b)'",
+    "argv": ["npx", "tsx", "src/main.ts", "((a)", "(a))", "(a)(b)", "2(b)"]
+  },
+  {
+    "out": "img/tests-pamyatka.png",
+    "prompt": "npx vitest run tests/pamyatka.test.ts --reporter=tree",
+    "argv": ["npx", "vitest", "run", "tests/pamyatka.test.ts", "--reporter=tree"]
+  },
+  {
+    "out": "img/tests.png",
+    "prompt": "npx vitest run",
+    "argv": ["npx", "vitest", "run"]
+  }
+]

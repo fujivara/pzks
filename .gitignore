@@ -1,0 +1,17 @@
+node_modules/
+_materials/
+
+lab*/submit/*.zip
+lab*/report/main.pdf
+
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.xdv
+_minted*/

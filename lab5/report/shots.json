@@ -1,0 +1,127 @@
+[
+  {
+    "out": "img/s1.png",
+    "prompt": "npx tsx src/main.ts 'a+b+c*d+d/e-g*h+i/j'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "a+b+c*d+d/e-g*h+i/j"
+    ]
+  },
+  {
+    "out": "img/s2.png",
+    "prompt": "npx tsx src/main.ts --brief 'a+b+c+d+e+f+g+h'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "--brief",
+      "a+b+c+d+e+f+g+h"
+    ]
+  },
+  {
+    "out": "img/s3.png",
+    "prompt": "npx tsx src/main.ts --brief 'a/b/c/d/e/f/g/h'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "--brief",
+      "a/b/c/d/e/f/g/h"
+    ]
+  },
+  {
+    "out": "img/s4.png",
+    "prompt": "npx tsx src/main.ts --brief 'a*2 + b/(b-a) - 1/x4/x3'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "--brief",
+      "a*2 + b/(b-a) - 1/x4/x3"
+    ]
+  },
+  {
+    "out": "img/s5.png",
+    "prompt": "npx tsx src/main.ts --brief 'a+b+c+d+e+f+g+h+i+j+k+l+m*n+o+p+q+a+a+t+u+v+w+x+y+z'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "--brief",
+      "a+b+c+d+e+f+g+h+i+j+k+l+m*n+o+p+q+a+a+t+u+v+w+x+y+z"
+    ]
+  },
+  {
+    "out": "img/s6.png",
+    "prompt": "npx tsx src/main.ts --brief 'a*(b-4) - 2*b*c - c*d - a*c*d/e/f/g - g-h-i-j'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "--brief",
+      "a*(b-4) - 2*b*c - c*d - a*c*d/e/f/g - g-h-i-j"
+    ]
+  },
+  {
+    "out": "img/s7.png",
+    "prompt": "npx tsx src/main.ts --brief 'sin(a*b+c-d) + max(x, y/z, 2*3) - rand()'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "--brief",
+      "sin(a*b+c-d) + max(x, y/z, 2*3) - rand()"
+    ]
+  },
+  {
+    "out": "img/line.png",
+    "prompt": "npx tsx src/main.ts --brief --topology=line --processors=8 'a+b+c+d+e+f+g+h'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "--brief",
+      "--topology=line",
+      "--processors=8",
+      "a+b+c+d+e+f+g+h"
+    ]
+  },
+  {
+    "out": "img/complete.png",
+    "prompt": "npx tsx src/main.ts --brief --topology=complete --processors=8 'a+b+c+d+e+f+g+h'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "--brief",
+      "--topology=complete",
+      "--processors=8",
+      "a+b+c+d+e+f+g+h"
+    ]
+  },
+  {
+    "out": "img/errors.png",
+    "prompt": "npx tsx src/main.ts --brief 'a+*b' 'a/(b-b)' 'x'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "--brief",
+      "a+*b",
+      "a/(b-b)",
+      "x"
+    ]
+  },
+  {
+    "out": "img/tests.png",
+    "prompt": "npx vitest run --reporter=tree",
+    "argv": [
+      "npx",
+      "vitest",
+      "run",
+      "--reporter=tree"
+    ]
+  }
+]

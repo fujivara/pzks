@@ -1,0 +1,70 @@
+\begin{tikzpicture}[
+    >={Stealth[length=2.4mm]},
+    every state/.style={draw, thick, minimum size=12mm, inner sep=1pt, font=\normalsize, fill=white},
+    every edge/.style={draw, semithick},
+    operand/.style={->, draw=blue!75!black},
+    call/.style={->, draw=green!50!black},
+    open/.style={->, draw=orange!90!black},
+    sign/.style={->, draw=violet},
+    binop/.style={->, draw=red!75!black},
+    close/.style={->, draw=brown!80!black},
+    sep/.style={->, draw=gray, dashed},
+    fin/.style={->, draw=black},
+  ]
+  \node[state, initial, initial text={}] (S) at (0,0) {S};
+  \node[state] (U) at (3,3.2) {U};
+  \node[state] (OB) at (4.6,0) {OB};
+  \node[state] (FN) at (3,-3.4) {FN};
+  \node[state] (FOB) at (7.4,-3.4) {FOB};
+  \node[state] (OP) at (9.4,3.2) {OP};
+  \node[state, accepting] (V) at (10.4,0) {V};
+  \node[state] (SEP) at (12.6,-3.4) {SEP};
+  \node[state, accepting] (E) at (13.6,1.6) {E};
+
+  \path[sign] (S) edge (U);
+  \path[open] (S) edge (OB);
+  \path[call] (S) edge (FN);
+  \path[operand] (S) edge[bend left=75, looseness=1.15] (V);
+
+  \path[open] (U) edge (OB);
+  \path[call] (U) edge[bend right=28] (FN);
+  \path[operand] (U) edge[bend left=8] (V);
+
+  \path[sign] (OB) edge[bend right=25] (U);
+  \path[open] (OB) edge[loop below] (OB);
+  \path[call] (OB) edge (FN);
+  \path[operand] (OB) edge (V);
+
+  \path[open] (FN) edge (FOB);
+
+  \path[operand] (FOB) edge[bend right=10] (V);
+  \path[close] (FOB) edge[bend left=10] (V);
+  \path[open] (FOB) edge[bend left=8] (OB);
+  \path[call] (FOB) edge[bend left=35] (FN);
+  \path[sign] (FOB) edge[bend right=22] (U);
+
+  \path[binop] (V) edge[bend left=12] (OP);
+  \path[close] (V) edge[loop right] (V);
+  \path[sep] (V) edge[bend left=12] (SEP);
+  \path[fin] (V) edge (E);
+
+  \path[operand] (OP) edge[bend left=12] (V);
+  \path[open] (OP) edge (OB);
+  \path[call] (OP) edge[bend right=18] (FN);
+
+  \path[operand] (SEP) edge[bend left=12] (V);
+  \path[call] (SEP) edge[bend left=30] (FN);
+  \path[open] (SEP) edge[bend left=6] (OB);
+  \path[sign] (SEP) edge[bend right=62, looseness=1.2] (U);
+
+  \matrix[below=1.4cm of FOB, anchor=north, column sep=4mm, row sep=1mm, nodes={font=\small, anchor=west}] {
+    \draw[operand] (0,0) -- (0.8,0); & \node {змінна або число}; &
+    \draw[call] (0,0) -- (0.8,0); & \node {ім'я функції}; &
+    \draw[open] (0,0) -- (0.8,0); & \node {відкриваюча дужка}; &
+    \draw[sign] (0,0) -- (0.8,0); & \node {унарний $+$ або $-$}; \\
+    \draw[binop] (0,0) -- (0.8,0); & \node {бінарний оператор}; &
+    \draw[close] (0,0) -- (0.8,0); & \node {закриваюча дужка}; &
+    \draw[sep] (0,0) -- (0.8,0); & \node {кома}; &
+    \draw[fin] (0,0) -- (0.8,0); & \node {кінець виразу}; \\
+  };
+\end{tikzpicture}

@@ -1,0 +1,115 @@
+\begin{footnotesize}
+\begin{longtable}{|c|c|p{1.9cm}|c|c|c|c|c|p{6.3cm}|}
+\caption{Результати моделювання всіх форм виразу РГР ($P = 8$, кільце)}\label{tab:results} \\
+\hline
+№ & Форма & Джерело & Оп. & $T_1$ & $T_p$ & $S$ & $E$ & Вираз \\ \hline
+\endfirsthead
+\multicolumn{9}{l}{Продовження таблиці \ref{tab:results}} \\
+\hline
+№ & Форма & Джерело & Оп. & $T_1$ & $T_p$ & $S$ & $E$ & Вираз \\ \hline
+\endhead
+1 & А23 & асоціативна & 17 & 26 & 13 & 2.000 & 0.250 & \texttt{\seqsplit{a-b*k+b*t+f*(q-5.9*f+5.9*g)-g*q-(f+g)/(d+q-w)}} \\ \hline
+2 & А3 & асоціативна & 20 & 32 & 13 & 2.462 & 0.308 & \texttt{\seqsplit{a-b*k+b*t+f*(q-5.9*f+5.9*g-1/(d+q-w))-g*q-g/(d+q-w)}} \\ \hline
+3 & А60 & асоціативна & 15 & 22 & 14 & 1.571 & 0.196 & \texttt{\seqsplit{a+b*(t-k)+f*(q+5.9*(g-f))-g*q-(f+g)/(d+q-w)}} \\ \hline
+4 & А60+К & асоц.+комут. & 15 & 22 & 14 & 1.571 & 0.196 & \texttt{\seqsplit{a-g*q+b*(t-k)+f*(q+5.9*(g-f))-(f+g)/(d+q-w)}} \\ \hline
+5 & А36 & асоціативна & 16 & 24 & 14 & 1.714 & 0.214 & \texttt{\seqsplit{a+b*(t-k)+f*(q-5.9*f+5.9*g)-g*q-(f+g)/(d+q-w)}} \\ \hline
+6 & А28 & асоціативна & 17 & 26 & 14 & 1.857 & 0.232 & \texttt{\seqsplit{a+b*(t-k)+5.9*(g*f-f*f)+f*q-g*q-(f+g)/(d+q-w)}} \\ \hline
+7 & А43+К & асоц.+комут. & 17 & 26 & 14 & 1.857 & 0.232 & \texttt{\seqsplit{a-b*k-g*q+(b*t+f*q)+5.9*f*(g-f)-(f+g)/(d+q-w)}} \\ \hline
+8 & А49 & асоціативна & 17 & 26 & 14 & 1.857 & 0.232 & \texttt{\seqsplit{a-b*k+b*t+f*(q-5.9*f)+g*(5.9*f-q)-(f+g)/(d+q-w)}} \\ \hline
+9 & А15 & асоціативна & 18 & 28 & 14 & 2.000 & 0.250 & \texttt{\seqsplit{a-b*k+b*t+5.9*(g*f-f*f)+f*q-g*q-(f+g)/(d+q-w)}} \\ \hline
+10 & А6+К & асоц.+комут. & 19 & 30 & 14 & 2.143 & 0.268 & \texttt{\seqsplit{a-b*k-g*q+(b*t+f*q)+(5.9*g*f-5.9*f*f)-(f+g)/(d+q-w)}} \\ \hline
+11 & А18 & асоціативна & 19 & 30 & 14 & 2.143 & 0.268 & \texttt{\seqsplit{a-b*k+b*t+f*(q+5.9*(g-f)-1/(d+q-w))-g*q-g/(d+q-w)}} \\ \hline
+12 & А3+К & асоц.+комут. & 20 & 32 & 14 & 2.286 & 0.286 & \texttt{\seqsplit{a-b*k+b*t-g*q-g/(d+q-w)+f*(q-5.9*f+5.9*g-1/(d+q-w))}} \\ \hline
+13 & А17 & асоціативна & 20 & 32 & 14 & 2.286 & 0.286 & \texttt{\seqsplit{a-b*k+b*t+f*(q-5.9*f+5.9*g-1/(d+q-w))-g*(q+1/(d+q-w))}} \\ \hline
+14 & А22 & асоціативна & 20 & 32 & 14 & 2.286 & 0.286 & \texttt{\seqsplit{a-b*k+b*t+f*(q-5.9*f-1/(d+q-w))+g*(5.9*f-q-1/(d+q-w))}} \\ \hline
+15 & А48 & асоціативна & 16 & 24 & 15 & 1.600 & 0.200 & \texttt{\seqsplit{a-b*k+b*t+f*(q+5.9*(g-f))-g*q-(f+g)/(d+q-w)}} \\ \hline
+16 & А52 & асоціативна & 16 & 24 & 15 & 1.600 & 0.200 & \texttt{\seqsplit{a+b*(t-k)+5.9*(g*f-f*f)+q*(f-g)-(f+g)/(d+q-w)}} \\ \hline
+17 & А52+К & асоц.+комут. & 16 & 24 & 15 & 1.600 & 0.200 & \texttt{\seqsplit{a+b*(t-k)+q*(f-g)+5.9*(g*f-f*f)-(f+g)/(d+q-w)}} \\ \hline
+18 & А55 & асоціативна & 16 & 24 & 15 & 1.600 & 0.200 & \texttt{\seqsplit{a+b*(t-k)+5.9*f*(g-f)+f*q-g*q-(f+g)/(d+q-w)}} \\ \hline
+19 & А55+К & асоц.+комут. & 16 & 24 & 15 & 1.600 & 0.200 & \texttt{\seqsplit{a+f*q-g*q+b*(t-k)+5.9*f*(g-f)-(f+g)/(d+q-w)}} \\ \hline
+20 & А59 & асоціативна & 16 & 24 & 15 & 1.600 & 0.200 & \texttt{\seqsplit{a+b*(t-k)+f*(5.9*g-5.9*f)+q*(f-g)-(f+g)/(d+q-w)}} \\ \hline
+21 & А59+К & асоц.+комут. & 16 & 24 & 15 & 1.600 & 0.200 & \texttt{\seqsplit{a+b*(t-k)+q*(f-g)+f*(5.9*g-5.9*f)-(f+g)/(d+q-w)}} \\ \hline
+22 & А28+К & асоц.+комут. & 17 & 26 & 15 & 1.733 & 0.217 & \texttt{\seqsplit{a+f*q-g*q+b*(t-k)+5.9*(g*f-f*f)-(f+g)/(d+q-w)}} \\ \hline
+23 & А34 & асоціативна & 17 & 26 & 15 & 1.733 & 0.217 & \texttt{\seqsplit{a+b*(t-k)-5.9*f*f+q*(f-g)+5.9*g*f-(f+g)/(d+q-w)}} \\ \hline
+24 & А37 & асоціативна & 17 & 26 & 15 & 1.733 & 0.217 & \texttt{\seqsplit{a+b*(t-k)-5.9*f*f+f*q+g*(5.9*f-q)-(f+g)/(d+q-w)}} \\ \hline
+25 & А37+К & асоц.+комут. & 17 & 26 & 15 & 1.733 & 0.217 & \texttt{\seqsplit{a+f*q+b*(t-k)-5.9*f*f+g*(5.9*f-q)-(f+g)/(d+q-w)}} \\ \hline
+26 & А40 & асоціативна & 17 & 26 & 15 & 1.733 & 0.217 & \texttt{\seqsplit{a-b*k+b*t+5.9*(g*f-f*f)+q*(f-g)-(f+g)/(d+q-w)}} \\ \hline
+27 & А40+К & асоц.+комут. & 17 & 26 & 15 & 1.733 & 0.217 & \texttt{\seqsplit{a-b*k+b*t+q*(f-g)+5.9*(g*f-f*f)-(f+g)/(d+q-w)}} \\ \hline
+28 & А47 & асоціативна & 17 & 26 & 15 & 1.733 & 0.217 & \texttt{\seqsplit{a-b*k+b*t+f*(5.9*g-5.9*f)+q*(f-g)-(f+g)/(d+q-w)}} \\ \hline
+29 & А47+К & асоц.+комут. & 17 & 26 & 15 & 1.733 & 0.217 & \texttt{\seqsplit{a-b*k+b*t+q*(f-g)+f*(5.9*g-5.9*f)-(f+g)/(d+q-w)}} \\ \hline
+30 & А49+К & асоц.+комут. & 17 & 26 & 15 & 1.733 & 0.217 & \texttt{\seqsplit{a-b*k+b*t+f*(q-5.9*f)+g*(5.9*f-q)-(f+g)/(d+q-w)}} \\ \hline
+31 & А11 & асоціативна & 18 & 28 & 15 & 1.867 & 0.233 & \texttt{\seqsplit{a+b*(t-k)-5.9*f*f+f*q+5.9*g*f-g*q-(f+g)/(d+q-w)}} \\ \hline
+32 & А11+К & асоц.+комут. & 18 & 28 & 15 & 1.867 & 0.233 & \texttt{\seqsplit{a+f*q-g*q+b*(t-k)+(5.9*g*f-5.9*f*f)-(f+g)/(d+q-w)}} \\ \hline
+33 & А15+К & асоц.+комут. & 18 & 28 & 15 & 1.867 & 0.233 & \texttt{\seqsplit{a-b*k-g*q+(b*t+f*q)+5.9*(g*f-f*f)-(f+g)/(d+q-w)}} \\ \hline
+34 & А21 & асоціативна & 18 & 28 & 15 & 1.867 & 0.233 & \texttt{\seqsplit{a-b*k+b*t-5.9*f*f+q*(f-g)+5.9*g*f-(f+g)/(d+q-w)}} \\ \hline
+35 & А24 & асоціативна & 18 & 28 & 15 & 1.867 & 0.233 & \texttt{\seqsplit{a-b*k+b*t-5.9*f*f+f*q+g*(5.9*f-q)-(f+g)/(d+q-w)}} \\ \hline
+36 & А24+К & асоц.+комут. & 18 & 28 & 15 & 1.867 & 0.233 & \texttt{\seqsplit{a-b*k+(b*t+f*q)-5.9*f*f+g*(5.9*f-q)-(f+g)/(d+q-w)}} \\ \hline
+37 & А31 & асоціативна & 18 & 28 & 15 & 1.867 & 0.233 & \texttt{\seqsplit{a+b*(t-k)+f*(q+5.9*(g-f)-1/(d+q-w))-g*q-g/(d+q-w)}} \\ \hline
+38 & А56 & асоціативна & 18 & 28 & 15 & 1.867 & 0.233 & \texttt{\seqsplit{a+b*(t-k)+f*(q+5.9*(g-f)-1/(d+q-w))-g*(q+1/(d+q-w))}} \\ \hline
+39 & А8 & асоціативна & 19 & 30 & 15 & 2.000 & 0.250 & \texttt{\seqsplit{a+b*(t-k)+f*(q-5.9*f+5.9*g-1/(d+q-w))-g*q-g/(d+q-w)}} \\ \hline
+40 & А30 & асоціативна & 19 & 30 & 15 & 2.000 & 0.250 & \texttt{\seqsplit{a+b*(t-k)+f*(q-5.9*f+5.9*g-1/(d+q-w))-g*(q+1/(d+q-w))}} \\ \hline
+41 & А35 & асоціативна & 19 & 30 & 15 & 2.000 & 0.250 & \texttt{\seqsplit{a+b*(t-k)+f*(q-5.9*f-1/(d+q-w))+g*(5.9*f-q-1/(d+q-w))}} \\ \hline
+42 & А44 & асоціативна & 19 & 30 & 15 & 2.000 & 0.250 & \texttt{\seqsplit{a-b*k+b*t+f*(q+5.9*(g-f)-1/(d+q-w))-g*(q+1/(d+q-w))}} \\ \hline
+43 & А45 & асоціативна & 19 & 30 & 15 & 2.000 & 0.250 & \texttt{\seqsplit{a-b*k+b*t+f*(5.9*(g-f)-1/(d+q-w))+q*(f-g)-g/(d+q-w)}} \\ \hline
+44 & А39+К & асоц.+комут. & 20 & 32 & 15 & 2.133 & 0.267 & \texttt{\seqsplit{a-b*k+(b*t-g*q)+5.9*f*(g-f)-g/(d+q-w)+f*(q-1/(d+q-w))}} \\ \hline
+45 & А42+К & асоц.+комут. & 20 & 32 & 15 & 2.133 & 0.267 & \texttt{\seqsplit{a-b*k+(b*t+f*q)+5.9*f*(g-f)-f/(d+q-w)-g*(q+1/(d+q-w))}} \\ \hline
+46 & А58 & асоціативна & 20 & 32 & 15 & 2.133 & 0.267 & \texttt{\seqsplit{a+b*(t-k)-f*(5.9*f+1/(d+q-w))+q*(f-g)+g*(5.9*f-1/(d+q-w))}} \\ \hline
+47 & А4 & асоціативна & 21 & 34 & 15 & 2.267 & 0.283 & \texttt{\seqsplit{a-b*k+b*t-5.9*f*f+q*(f-g)+5.9*g*f-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+48 & ЛР2 & ЛР2 & 22 & 36 & 15 & 2.400 & 0.300 & \texttt{\seqsplit{a-b*k-g*q+5.9*g*f-g/(d+q-w)+(b*t+f*q-5.9*f*f-f/(d+q-w))}} \\ \hline
+49 & А48+К & асоц.+комут. & 16 & 24 & 16 & 1.500 & 0.188 & \texttt{\seqsplit{a-b*k+b*t-g*q+f*(q+5.9*(g-f))-(f+g)/(d+q-w)}} \\ \hline
+50 & А34+К & асоц.+комут. & 17 & 26 & 16 & 1.625 & 0.203 & \texttt{\seqsplit{a+b*(t-k)+q*(f-g)+(5.9*g*f-5.9*f*f)-(f+g)/(d+q-w)}} \\ \hline
+51 & А43 & асоціативна & 17 & 26 & 16 & 1.625 & 0.203 & \texttt{\seqsplit{a-b*k+b*t+5.9*f*(g-f)+f*q-g*q-(f+g)/(d+q-w)}} \\ \hline
+52 & А21+К & асоц.+комут. & 18 & 28 & 16 & 1.750 & 0.219 & \texttt{\seqsplit{a-b*k+b*t+q*(f-g)+(5.9*g*f-5.9*f*f)-(f+g)/(d+q-w)}} \\ \hline
+53 & А53 & асоціативна & 18 & 28 & 16 & 1.750 & 0.219 & \texttt{\seqsplit{a+b*(t-k)+5.9*f*(g-f)+q*(f-g)-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+54 & А53+К & асоц.+комут. & 18 & 28 & 16 & 1.750 & 0.219 & \texttt{\seqsplit{a+b*(t-k)+5.9*f*(g-f)+q*(f-g)-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+55 & А57 & асоціативна & 18 & 28 & 16 & 1.750 & 0.219 & \texttt{\seqsplit{a+b*(t-k)+f*(5.9*(g-f)-1/(d+q-w))+q*(f-g)-g/(d+q-w)}} \\ \hline
+56 & А6 & асоціативна & 19 & 30 & 16 & 1.875 & 0.234 & \texttt{\seqsplit{a-b*k+b*t-5.9*f*f+f*q+5.9*g*f-g*q-(f+g)/(d+q-w)}} \\ \hline
+57 & А26 & асоціативна & 19 & 30 & 16 & 1.875 & 0.234 & \texttt{\seqsplit{a+b*(t-k)+5.9*(g*f-f*f)+q*(f-g)-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+58 & А26+К & асоц.+комут. & 19 & 30 & 16 & 1.875 & 0.234 & \texttt{\seqsplit{a+b*(t-k)+q*(f-g)+5.9*(g*f-f*f)-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+59 & А29 & асоціативна & 19 & 30 & 16 & 1.875 & 0.234 & \texttt{\seqsplit{a+b*(t-k)+5.9*f*(g-f)+f*q-g*q-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+60 & А29+К & асоц.+комут. & 19 & 30 & 16 & 1.875 & 0.234 & \texttt{\seqsplit{a+f*q-g*q+b*(t-k)+5.9*f*(g-f)-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+61 & А41 & асоціативна & 19 & 30 & 16 & 1.875 & 0.234 & \texttt{\seqsplit{a-b*k+b*t+5.9*f*(g-f)+q*(f-g)-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+62 & А41+К & асоц.+комут. & 19 & 30 & 16 & 1.875 & 0.234 & \texttt{\seqsplit{a-b*k+b*t+5.9*f*(g-f)+q*(f-g)-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+63 & А7 & асоціативна & 20 & 32 & 16 & 2.000 & 0.250 & \texttt{\seqsplit{a+b*(t-k)+5.9*(g*f-f*f)+f*q-g*q-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+64 & А9 & асоціативна & 20 & 32 & 16 & 2.000 & 0.250 & \texttt{\seqsplit{a+b*(t-k)-5.9*f*f+q*(f-g)+5.9*g*f-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+65 & А13 & асоціативна & 20 & 32 & 16 & 2.000 & 0.250 & \texttt{\seqsplit{a-b*k+b*t+5.9*(g*f-f*f)+q*(f-g)-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+66 & А13+К & асоц.+комут. & 20 & 32 & 16 & 2.000 & 0.250 & \texttt{\seqsplit{a-b*k+b*t+q*(f-g)+5.9*(g*f-f*f)-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+67 & А19 & асоціативна & 20 & 32 & 16 & 2.000 & 0.250 & \texttt{\seqsplit{a-b*k+b*t+f*(5.9*g-5.9*f-1/(d+q-w))+q*(f-g)-g/(d+q-w)}} \\ \hline
+68 & А25+К & асоц.+комут. & 20 & 32 & 16 & 2.000 & 0.250 & \texttt{\seqsplit{a-g*q+b*(t-k)-g/(d+q-w)+5.9*(g*f-f*f)+f*(q-1/(d+q-w))}} \\ \hline
+69 & А27+К & асоц.+комут. & 20 & 32 & 16 & 2.000 & 0.250 & \texttt{\seqsplit{a+f*q+b*(t-k)-f/(d+q-w)+5.9*(g*f-f*f)-g*(q+1/(d+q-w))}} \\ \hline
+70 & А50 & асоціативна & 20 & 32 & 16 & 2.000 & 0.250 & \texttt{\seqsplit{a+b*(t-k)+5.9*(g*f-f*f)+f*(q-1/(d+q-w))-g*(q+1/(d+q-w))}} \\ \hline
+71 & А1 & асоціативна & 21 & 34 & 16 & 2.125 & 0.266 & \texttt{\seqsplit{a+b*(t-k)-5.9*f*f+f*q+5.9*g*f-g*q-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+72 & А1+К & асоц.+комут. & 21 & 34 & 16 & 2.125 & 0.266 & \texttt{\seqsplit{a+f*q-g*q+b*(t-k)+(5.9*g*f-5.9*f*f)-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+73 & А2 & асоціативна & 21 & 34 & 16 & 2.125 & 0.266 & \texttt{\seqsplit{a-b*k+b*t+5.9*(g*f-f*f)+f*q-g*q-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+74 & А14 & асоціативна & 21 & 34 & 16 & 2.125 & 0.266 & \texttt{\seqsplit{a-b*k+b*t+5.9*(g*f-f*f)+f*q-g*(q+1/(d+q-w))-f/(d+q-w)}} \\ \hline
+75 & А38 & асоціативна & 21 & 34 & 16 & 2.125 & 0.266 & \texttt{\seqsplit{a-b*k+b*t+5.9*(g*f-f*f)+f*(q-1/(d+q-w))-g*(q+1/(d+q-w))}} \\ \hline
+76 & А46 & асоціативна & 21 & 34 & 16 & 2.125 & 0.266 & \texttt{\seqsplit{a-b*k+b*t-f*(5.9*f+1/(d+q-w))+q*(f-g)+g*(5.9*f-1/(d+q-w))}} \\ \hline
+77 & К0 & комутативна & 22 & 36 & 16 & 2.250 & 0.281 & \texttt{\seqsplit{a-b*k+b*t-f*f*5.9+f*q+g*f*5.9-g*q-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+78 & К2 & комутативна & 22 & 36 & 16 & 2.250 & 0.281 & \texttt{\seqsplit{a-b*k-g*q+(b*t+f*q)+(g*f*5.9-f*f*5.9)-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+79 & А0+К & асоц.+комут. & 22 & 36 & 16 & 2.250 & 0.281 & \texttt{\seqsplit{a-b*k-g*q+(b*t+f*q)+(5.9*g*f-5.9*f*f)-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+80 & А18+К & асоц.+комут. & 19 & 30 & 17 & 1.765 & 0.221 & \texttt{\seqsplit{a-b*k+b*t-g*q-g/(d+q-w)+f*(q+5.9*(g-f)-1/(d+q-w))}} \\ \hline
+81 & А32 & асоціативна & 19 & 30 & 17 & 1.765 & 0.221 & \texttt{\seqsplit{a+b*(t-k)+f*(5.9*g-5.9*f-1/(d+q-w))+q*(f-g)-g/(d+q-w)}} \\ \hline
+82 & А51 & асоціативна & 19 & 30 & 17 & 1.765 & 0.221 & \texttt{\seqsplit{a+b*(t-k)+5.9*f*(g-f)+f*(q-1/(d+q-w))-g*q-g/(d+q-w)}} \\ \hline
+83 & А51+К & асоц.+комут. & 19 & 30 & 17 & 1.765 & 0.221 & \texttt{\seqsplit{a-g*q+b*(t-k)+5.9*f*(g-f)-g/(d+q-w)+f*(q-1/(d+q-w))}} \\ \hline
+84 & А54 & асоціативна & 19 & 30 & 17 & 1.765 & 0.221 & \texttt{\seqsplit{a+b*(t-k)+5.9*f*(g-f)+f*q-g*(q+1/(d+q-w))-f/(d+q-w)}} \\ \hline
+85 & А54+К & асоц.+комут. & 19 & 30 & 17 & 1.765 & 0.221 & \texttt{\seqsplit{a+f*q+b*(t-k)+5.9*f*(g-f)-f/(d+q-w)-g*(q+1/(d+q-w))}} \\ \hline
+86 & А7+К & асоц.+комут. & 20 & 32 & 17 & 1.882 & 0.235 & \texttt{\seqsplit{a+f*q-g*q+b*(t-k)+5.9*(g*f-f*f)-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+87 & А9+К & асоц.+комут. & 20 & 32 & 17 & 1.882 & 0.235 & \texttt{\seqsplit{a+b*(t-k)+q*(f-g)+(5.9*g*f-5.9*f*f)-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+88 & А16+К & асоц.+комут. & 20 & 32 & 17 & 1.882 & 0.235 & \texttt{\seqsplit{a-b*k-g*q+(b*t+f*q)+5.9*f*(g-f)-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+89 & А27 & асоціативна & 20 & 32 & 17 & 1.882 & 0.235 & \texttt{\seqsplit{a+b*(t-k)+5.9*(g*f-f*f)+f*q-g*(q+1/(d+q-w))-f/(d+q-w)}} \\ \hline
+90 & А33+К & асоц.+комут. & 20 & 32 & 17 & 1.882 & 0.235 & \texttt{\seqsplit{a+b*(t-k)+q*(f-g)-5.9*f*f-f/(d+q-w)+g*(5.9*f-1/(d+q-w))}} \\ \hline
+91 & А39 & асоціативна & 20 & 32 & 17 & 1.882 & 0.235 & \texttt{\seqsplit{a-b*k+b*t+5.9*f*(g-f)+f*(q-1/(d+q-w))-g*q-g/(d+q-w)}} \\ \hline
+92 & А42 & асоціативна & 20 & 32 & 17 & 1.882 & 0.235 & \texttt{\seqsplit{a-b*k+b*t+5.9*f*(g-f)+f*q-g*(q+1/(d+q-w))-f/(d+q-w)}} \\ \hline
+93 & А2+К & асоц.+комут. & 21 & 34 & 17 & 2.000 & 0.250 & \texttt{\seqsplit{a-b*k-g*q+(b*t+f*q)+5.9*(g*f-f*f)-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+94 & А4+К & асоц.+комут. & 21 & 34 & 17 & 2.000 & 0.250 & \texttt{\seqsplit{a-b*k+b*t+q*(f-g)+(5.9*g*f-5.9*f*f)-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+95 & А5 & асоціативна & 21 & 34 & 17 & 2.000 & 0.250 & \texttt{\seqsplit{a-b*k+b*t-5.9*f*f+f*q+g*(5.9*f-q-1/(d+q-w))-f/(d+q-w)}} \\ \hline
+96 & А12 & асоціативна & 21 & 34 & 17 & 2.000 & 0.250 & \texttt{\seqsplit{a-b*k+b*t+5.9*(g*f-f*f)+f*(q-1/(d+q-w))-g*q-g/(d+q-w)}} \\ \hline
+97 & К1 & комутативна & 22 & 36 & 17 & 2.118 & 0.265 & \texttt{\seqsplit{a-b*k+b*t+f*q-g*q-f*f*5.9+g*f*5.9-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+98 & А10 & асоціативна & 20 & 32 & 18 & 1.778 & 0.222 & \texttt{\seqsplit{a+b*(t-k)-5.9*f*f+f*q+g*(5.9*f-q-1/(d+q-w))-f/(d+q-w)}} \\ \hline
+99 & А16 & асоціативна & 20 & 32 & 18 & 1.778 & 0.222 & \texttt{\seqsplit{a-b*k+b*t+5.9*f*(g-f)+f*q-g*q-f/(d+q-w)-g/(d+q-w)}} \\ \hline
+100 & А25 & асоціативна & 20 & 32 & 18 & 1.778 & 0.222 & \texttt{\seqsplit{a+b*(t-k)+5.9*(g*f-f*f)+f*(q-1/(d+q-w))-g*q-g/(d+q-w)}} \\ \hline
+101 & А33 & асоціативна & 20 & 32 & 18 & 1.778 & 0.222 & \texttt{\seqsplit{a+b*(t-k)-5.9*f*f+q*(f-g)+g*(5.9*f-1/(d+q-w))-f/(d+q-w)}} \\ \hline
+102 & А20 & асоціативна & 21 & 34 & 18 & 1.889 & 0.236 & \texttt{\seqsplit{a-b*k+b*t-5.9*f*f+q*(f-g)+g*(5.9*f-1/(d+q-w))-f/(d+q-w)}} \\ \hline
+103 & А20+К & асоц.+комут. & 21 & 34 & 19 & 1.789 & 0.224 & \texttt{\seqsplit{a-b*k+b*t+q*(f-g)-5.9*f*f-f/(d+q-w)+g*(5.9*f-1/(d+q-w))}} \\ \hline
+\end{longtable}
+\end{footnotesize}

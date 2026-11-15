@@ -1,0 +1,25 @@
+{
+  "name": "pzks-labs",
+  "version": "1.0.0",
+  "scripts": {
+    "typecheck": "tsc",
+    "test": "vitest run",
+    "format": "prettier --write lab*/src lab*/tests common/tools",
+    "lab1": "tsx lab1/src/main.ts",
+    "lab2": "tsx lab2/src/main.ts",
+    "lab3": "tsx lab3/src/main.ts",
+    "lab4": "tsx lab4/src/main.ts",
+    "lab5": "tsx lab5/src/main.ts",
+    "lab6": "tsx lab6/src/main.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "prettier": "^3.10.1",
+    "puppeteer-core": "^25.17.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.0"
+  },
+  "type": "module",
+  "private": true
+}

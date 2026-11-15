@@ -1,0 +1,68 @@
+\documentclass[14pt,a4paper]{extarticle}
+
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\setmonofont{DejaVu Sans Mono}[Scale=0.78]
+\usepackage[english,ukrainian]{babel}
+
+\usepackage[left=3cm,right=1.5cm,top=2cm,bottom=2cm]{geometry}
+\usepackage{setspace}
+\renewcommand{\normalsize}{\fontsize{14pt}{16.8pt}\selectfont}
+\linespread{1.43}
+\usepackage{indentfirst}
+\setlength{\parindent}{1.25cm}
+\setlength{\parskip}{0pt}
+
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{multirow}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\setlist{nosep,leftmargin=1.9cm,labelsep=0.3cm}
+\setlist[itemize]{label=--}
+
+\usepackage{caption}
+\captionsetup{labelsep=endash,font=normalsize,skip=6pt}
+\captionsetup[figure]{name=Рисунок,justification=centering}
+\captionsetup[table]{name=Таблиця,justification=raggedright,singlelinecheck=false,position=top}
+\setlength{\LTcapwidth}{\linewidth}
+
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\bfseries\centering}{}{0pt}{}
+\titlespacing*{\section}{0pt}{6pt}{6pt}
+\titleformat{\subsection}[runin]{\normalfont\bfseries}{}{0pt}{}
+\titlespacing*{\subsection}{\parindent}{4pt}{0pt}
+\newcommand{\heading}[1]{\par\vspace{2pt}{\hspace*{\parindent}\bfseries #1}\par}
+
+\usepackage{tikz}
+\usetikzlibrary{automata,positioning,arrows.meta,calc,shapes.geometric,fit,patterns}
+
+\usepackage[outputdir=.]{minted}
+\definecolor{codebg}{HTML}{F7F7F7}
+\setminted{
+  fontsize=\footnotesize,
+  breaklines=true,
+  breakanywhere=true,
+  bgcolor=codebg,
+  frame=single,
+  rulecolor=\color{black!20},
+  framesep=2mm,
+  tabsize=2,
+  style=friendly,
+  baselinestretch=1.0,
+}
+\newcommand{\codefile}[1]{\par\noindent\textbf{\texttt{\normalsize #1}}\par\inputminted{typescript}{../#1}}
+\usepackage{adjustbox}
+
+\newcommand{\terminal}[4][0.375]{%
+  \begin{figure}[H]
+    \centering
+    \adjustbox{max width=\linewidth,max height=0.8\textheight}{\includegraphics[scale=#1]{#2}}
+    \caption{#3}\label{#4}
+  \end{figure}}
+
+\usepackage[hidelinks]{hyperref}

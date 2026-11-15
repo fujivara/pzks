@@ -1,0 +1,101 @@
+[
+  {
+    "out": "img/g1.png",
+    "prompt": "npx tsx src/main.ts 'a+b*c+d'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "a+b*c+d"
+    ]
+  },
+  {
+    "out": "img/k1.png",
+    "prompt": "npx tsx src/main.ts 'a-b*c+k'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "a-b*c+k"
+    ]
+  },
+  {
+    "out": "img/k2.png",
+    "prompt": "npx tsx src/main.ts --brief 'A - B*c - L*k*2 + D*t/d*y - H + Q*3 - J*(w-1)/r + P'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "--brief",
+      "A - B*c - L*k*2 + D*t/d*y - H + Q*3 - J*(w-1)/r + P"
+    ]
+  },
+  {
+    "out": "img/k3.png",
+    "prompt": "npx tsx src/main.ts --brief 'A-B*c-J*(d*t*j-u*t+c*r-1+w-k/q+m*(n-k*s+z*(y+u*p-y/r-5)+x+t/2))/r+P'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "--brief",
+      "A-B*c-J*(d*t*j-u*t+c*r-1+w-k/q+m*(n-k*s+z*(y+u*p-y/r-5)+x+t/2))/r+P"
+    ]
+  },
+  {
+    "out": "img/k4.png",
+    "prompt": "npx tsx src/main.ts --brief 'a + b*c + d + e*f*g + h*i + j*(k + L + m*(n-p*q+r) - s*t)'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "--brief",
+      "a + b*c + d + e*f*g + h*i + j*(k + L + m*(n-p*q+r) - s*t)"
+    ]
+  },
+  {
+    "out": "img/k5.png",
+    "prompt": "npx tsx src/main.ts --brief 'exp(sin(a+b/2-pi)+a*cos(a*pi+b*pi/3-w+k*t)-5+log(2.72)/T-1)+2048+a+b*c+log(t-1)-2*log(Q)-8*d/dt*exp(t/2+H)-sin(a)/cos(a)'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "--brief",
+      "exp(sin(a+b/2-pi)+a*cos(a*pi+b*pi/3-w+k*t)-5+log(2.72)/T-1)+2048+a+b*c+log(t-1)-2*log(Q)-8*d/dt*exp(t/2+H)-sin(a)/cos(a)"
+    ]
+  },
+  {
+    "out": "img/division.png",
+    "prompt": "npx tsx src/main.ts --brief 'a/b/c/d' 'x+y*z/w/(u-v)'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "--brief",
+      "a/b/c/d",
+      "x+y*z/w/(u-v)"
+    ]
+  },
+  {
+    "out": "img/edge.png",
+    "prompt": "npx tsx src/main.ts --brief 'a+b+c' 'x' 'a+*b'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "--brief",
+      "a+b+c",
+      "x",
+      "a+*b"
+    ]
+  },
+  {
+    "out": "img/tests.png",
+    "prompt": "npx vitest run --reporter=tree",
+    "argv": [
+      "npx",
+      "vitest",
+      "run",
+      "--reporter=tree"
+    ]
+  }
+]

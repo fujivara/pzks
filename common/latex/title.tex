@@ -1,0 +1,31 @@
+\newcommand{\maketitlepagewith}[2]{%
+  \begin{titlepage}
+    \begin{center}
+      \singlespacing
+      Міністерство освіти і науки України\\
+      Національний технічний університет України\\
+      «Київський політехнічний інститут імені Ігоря Сікорського»\\
+      Факультет інформатики та обчислювальної техніки
+
+      \vspace*{\fill}
+
+      {\fontsize{19}{24}\selectfont\bfseries #1}\\[6pt]
+      з дисципліни «Програмне забезпечення комп’ютерних систем»\\[6pt]
+      на тему: «#2»
+
+      \vspace*{\fill}
+
+      \begin{tabularx}{\linewidth}{@{}X@{\hspace{2cm}}l@{}}
+        Виконав: & Перевірив: \\[6pt]
+        студент групи ІМ-61мп & асистент кафедри ОТ \\
+        Скиба Марат Олександрович & Кобилюк А. Г. \\
+      \end{tabularx}
+
+      \vspace*{\fill}
+
+      Київ 2026
+    \end{center}
+  \end{titlepage}
+  \setcounter{page}{2}}
+
+\newcommand{\maketitlepage}[2]{\maketitlepagewith{Лабораторна робота №#1}{#2}}

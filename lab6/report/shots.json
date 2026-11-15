@@ -1,0 +1,88 @@
+[
+  {
+    "out": "img/ch1.png",
+    "prompt": "npx tsx ../lab1/src/main.ts --trace 'a-b*k+b*t-f*f*5.9+f*q+g*f*5.9-g*q-f/(d+q-w)-g/(d+q-w)'",
+    "argv": [
+      "npx",
+      "tsx",
+      "../lab1/src/main.ts",
+      "--trace",
+      "a-b*k+b*t-f*f*5.9+f*q+g*f*5.9-g*q-f/(d+q-w)-g/(d+q-w)"
+    ]
+  },
+  {
+    "out": "img/ch2.png",
+    "prompt": "npx tsx ../lab2/src/main.ts 'a-b*k+b*t-f*f*5.9+f*q+g*f*5.9-g*q-f/(d+q-w)-g/(d+q-w)'",
+    "argv": [
+      "npx",
+      "tsx",
+      "../lab2/src/main.ts",
+      "a-b*k+b*t-f*f*5.9+f*q+g*f*5.9-g*q-f/(d+q-w)-g/(d+q-w)"
+    ]
+  },
+  {
+    "out": "img/ch3.png",
+    "prompt": "npx tsx ../lab3/src/main.ts --brief 'a-b*k+b*t-f*f*5.9+f*q+g*f*5.9-g*q-f/(d+q-w)-g/(d+q-w)'",
+    "argv": [
+      "npx",
+      "tsx",
+      "../lab3/src/main.ts",
+      "--brief",
+      "a-b*k+b*t-f*f*5.9+f*q+g*f*5.9-g*q-f/(d+q-w)-g/(d+q-w)"
+    ]
+  },
+  {
+    "out": "img/ch4.png",
+    "prompt": "npx tsx ../lab4/src/main.ts --show=12 'a-b*k+b*t-f*f*5.9+f*q+g*f*5.9-g*q-f/(d+q-w)-g/(d+q-w)'",
+    "argv": [
+      "npx",
+      "tsx",
+      "../lab4/src/main.ts",
+      "--show=12",
+      "a-b*k+b*t-f*f*5.9+f*q+g*f*5.9-g*q-f/(d+q-w)-g/(d+q-w)"
+    ]
+  },
+  {
+    "out": "img/ch5.png",
+    "prompt": "npx tsx ../lab5/src/main.ts --brief 'a-b*k+b*t-f*f*5.9+f*q+g*f*5.9-g*q-f/(d+q-w)-g/(d+q-w)'",
+    "argv": [
+      "npx",
+      "tsx",
+      "../lab5/src/main.ts",
+      "--brief",
+      "a-b*k+b*t-f*f*5.9+f*q+g*f*5.9-g*q-f/(d+q-w)-g/(d+q-w)"
+    ]
+  },
+  {
+    "out": "img/ch6.png",
+    "prompt": "npx tsx src/main.ts --show=20 'a-b*k+b*t-f*f*5.9+f*q+g*f*5.9-g*q-f/(d+q-w)-g/(d+q-w)'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "--show=20",
+      "a-b*k+b*t-f*f*5.9+f*q+g*f*5.9-g*q-f/(d+q-w)-g/(d+q-w)"
+    ]
+  },
+  {
+    "out": "img/ch6-small.png",
+    "prompt": "npx tsx src/main.ts 'a*b-2*a+b*c-c*2' 'A - B*c - L*k*2 + D*t/d*y - H + Q*3 - J*(w-1)/r + P'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "a*b-2*a+b*c-c*2",
+      "A - B*c - L*k*2 + D*t/d*y - H + Q*3 - J*(w-1)/r + P"
+    ]
+  },
+  {
+    "out": "img/tests.png",
+    "prompt": "npx vitest run --reporter=tree",
+    "argv": [
+      "npx",
+      "vitest",
+      "run",
+      "--reporter=tree"
+    ]
+  }
+]

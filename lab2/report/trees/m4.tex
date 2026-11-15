@@ -1,0 +1,81 @@
+\begin{tikzpicture}[
+    op/.style={circle, draw, thick, minimum size=7mm, inner sep=0pt, fill=white},
+    operand/.style={inner sep=1pt},
+    level/.style={font=\footnotesize\itshape, text=black!55},
+    >={Stealth[length=1.8mm]},
+  ]
+  \node[op] (n0) at (11.00, -6.25) {\textbf{-}};
+  \node[op] (n1) at (5.50, -5.00) {\textbf{-}};
+  \node[op] (n2) at (2.34, -3.75) {\textbf{-}};
+  \node[op] (n3) at (0.83, -2.50) {\textbf{*}};
+  \node[operand] (n4) at (0.00, 0.00) {$a$};
+  \node[op] (n5) at (1.65, -1.25) {\textbf{-}};
+  \node[operand] (n6) at (1.10, 0.00) {$b$};
+  \node[operand] (n7) at (2.20, 0.00) {$4$};
+  \node[op] (n8) at (3.85, -1.25) {\textbf{+}};
+  \node[operand] (n9) at (3.30, 0.00) {$i$};
+  \node[operand] (n10) at (4.40, 0.00) {$j$};
+  \node[op] (n11) at (8.66, -3.75) {\textbf{+}};
+  \node[op] (n12) at (6.88, -2.50) {\textbf{*}};
+  \node[op] (n13) at (6.05, -1.25) {\textbf{*}};
+  \node[operand] (n14) at (5.50, 0.00) {$2$};
+  \node[operand] (n15) at (6.60, 0.00) {$b$};
+  \node[operand] (n16) at (7.70, 0.00) {$c$};
+  \node[op] (n17) at (10.45, -2.50) {\textbf{+}};
+  \node[op] (n18) at (9.35, -1.25) {\textbf{*}};
+  \node[operand] (n19) at (8.80, 0.00) {$c$};
+  \node[operand] (n20) at (9.90, 0.00) {$d$};
+  \node[op] (n21) at (11.55, -1.25) {\textbf{+}};
+  \node[operand] (n22) at (11.00, 0.00) {$g$};
+  \node[operand] (n23) at (12.10, 0.00) {$h$};
+  \node[op] (n24) at (16.50, -3.75) {\textbf{/}};
+  \node[op] (n25) at (14.85, -2.50) {\textbf{*}};
+  \node[op] (n26) at (13.75, -1.25) {\textbf{*}};
+  \node[operand] (n27) at (13.20, 0.00) {$a$};
+  \node[operand] (n28) at (14.30, 0.00) {$c$};
+  \node[op] (n29) at (15.95, -1.25) {\textbf{/}};
+  \node[operand] (n30) at (15.40, 0.00) {$d$};
+  \node[operand] (n31) at (16.50, 0.00) {$e$};
+  \node[op] (n32) at (18.15, -1.25) {\textbf{*}};
+  \node[operand] (n33) at (17.60, 0.00) {$f$};
+  \node[operand] (n34) at (18.70, 0.00) {$g$};
+  \draw[->] (n1) -- (n0);
+  \draw[->] (n24) -- (n0);
+  \draw[->] (n2) -- (n1);
+  \draw[->] (n11) -- (n1);
+  \draw[->] (n3) -- (n2);
+  \draw[->] (n8) -- (n2);
+  \draw[->] (n4) -- (n3);
+  \draw[->] (n5) -- (n3);
+  \draw[->] (n6) -- (n5);
+  \draw[->] (n7) -- (n5);
+  \draw[->] (n9) -- (n8);
+  \draw[->] (n10) -- (n8);
+  \draw[->] (n12) -- (n11);
+  \draw[->] (n17) -- (n11);
+  \draw[->] (n13) -- (n12);
+  \draw[->] (n16) -- (n12);
+  \draw[->] (n14) -- (n13);
+  \draw[->] (n15) -- (n13);
+  \draw[->] (n18) -- (n17);
+  \draw[->] (n21) -- (n17);
+  \draw[->] (n19) -- (n18);
+  \draw[->] (n20) -- (n18);
+  \draw[->] (n22) -- (n21);
+  \draw[->] (n23) -- (n21);
+  \draw[->] (n25) -- (n24);
+  \draw[->] (n32) -- (n24);
+  \draw[->] (n26) -- (n25);
+  \draw[->] (n29) -- (n25);
+  \draw[->] (n27) -- (n26);
+  \draw[->] (n28) -- (n26);
+  \draw[->] (n30) -- (n29);
+  \draw[->] (n31) -- (n29);
+  \draw[->] (n33) -- (n32);
+  \draw[->] (n34) -- (n32);
+  \node[level] at (-1.2, -1.25) {1};
+  \node[level] at (-1.2, -2.50) {2};
+  \node[level] at (-1.2, -3.75) {3};
+  \node[level] at (-1.2, -5.00) {4};
+  \node[level] at (-1.2, -6.25) {5};
+\end{tikzpicture}

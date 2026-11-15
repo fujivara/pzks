@@ -1,0 +1,187 @@
+[
+  {
+    "out": "img/m1.png",
+    "prompt": "npx tsx src/main.ts 'a+b+c+d+e+f+g+h'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "a+b+c+d+e+f+g+h"
+    ]
+  },
+  {
+    "out": "img/m2.png",
+    "prompt": "npx tsx src/main.ts 'a-b-c-d-e-f-g-h'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "a-b-c-d-e-f-g-h"
+    ]
+  },
+  {
+    "out": "img/m3.png",
+    "prompt": "npx tsx src/main.ts 'a/b/c/d/e/f/g/h'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "a/b/c/d/e/f/g/h"
+    ]
+  },
+  {
+    "out": "img/m4.png",
+    "prompt": "npx tsx src/main.ts 'a*(b-4) - 2*b*c - c*d - a*c*d/e/f/g - g-h-i-j'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "a*(b-4) - 2*b*c - c*d - a*c*d/e/f/g - g-h-i-j"
+    ]
+  },
+  {
+    "out": "img/p1.png",
+    "prompt": "npx tsx src/main.ts 'a+(b+c+d+(e+f)+g)+h'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "a+(b+c+d+(e+f)+g)+h"
+    ]
+  },
+  {
+    "out": "img/p2.png",
+    "prompt": "npx tsx src/main.ts 'a-((b-c-d)-(e-f)-g)-h'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "a-((b-c-d)-(e-f)-g)-h"
+    ]
+  },
+  {
+    "out": "img/s1.png",
+    "prompt": "npx tsx src/main.ts '-(-i)/1.0 + 0 - 0*k*h + 2 - 4.8/2 + 1*e/2'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "-(-i)/1.0 + 0 - 0*k*h + 2 - 4.8/2 + 1*e/2"
+    ]
+  },
+  {
+    "out": "img/s2.png",
+    "prompt": "npx tsx src/main.ts 'a*2/0 + b/(b+b*0-1*b) - 1/(c*2*4.76*(1-2+1))'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "a*2/0 + b/(b+b*0-1*b) - 1/(c*2*4.76*(1-2+1))"
+    ]
+  },
+  {
+    "out": "img/x1.png",
+    "prompt": "npx tsx src/main.ts 'a+b*c + k - x - d - e - f/g/h/q'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "a+b*c + k - x - d - e - f/g/h/q"
+    ]
+  },
+  {
+    "out": "img/x2.png",
+    "prompt": "npx tsx src/main.ts 'a+b+0 + 1*c + d/1 + e*0 + 1+2+3+4'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "a+b+0 + 1*c + d/1 + e*0 + 1+2+3+4"
+    ]
+  },
+  {
+    "out": "img/x3.png",
+    "prompt": "npx tsx src/main.ts 'sin(a*b+c-d) + max(x, y/z, 2*3) - rand()'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "sin(a*b+c-d) + max(x, y/z, 2*3) - rand()"
+    ]
+  },
+  {
+    "out": "img/x4.png",
+    "prompt": "npx tsx src/main.ts 'a*(b+c-1)*d - (x-y)*(x+y)/(k-1)'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "a*(b+c-1)*d - (x-y)*(x+y)/(k-1)"
+    ]
+  },
+  {
+    "out": "img/e.png",
+    "prompt": "npx tsx src/main.ts '5040/8/7/6/5/4/3/2' '10-9-8-7-6-5-4-3-2-1' '64-(32-16)-8-(4-2-1)'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "5040/8/7/6/5/4/3/2",
+      "10-9-8-7-6-5-4-3-2-1",
+      "64-(32-16)-8-(4-2-1)"
+    ]
+  },
+  {
+    "out": "img/edge-syntax.png",
+    "prompt": "npx tsx src/main.ts 'a+*b-(c'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "a+*b-(c"
+    ]
+  },
+  {
+    "out": "img/edge-zero.png",
+    "prompt": "npx tsx src/main.ts 'a+b/0' '0/x + y*(z-z)/1'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "a+b/0",
+      "0/x + y*(z-z)/1"
+    ]
+  },
+  {
+    "out": "img/edge-signs.png",
+    "prompt": "npx tsx src/main.ts '-(a+b)' 'a*(-b)/(-c)' 'a+a+a-b*a+a*b'",
+    "argv": [
+      "npx",
+      "tsx",
+      "src/main.ts",
+      "-(a+b)",
+      "a*(-b)/(-c)",
+      "a+a+a-b*a+a*b"
+    ]
+  },
+  {
+    "out": "img/tests-pamyatka.png",
+    "prompt": "npx vitest run tests/pamyatka.test.ts --reporter=tree",
+    "argv": [
+      "npx",
+      "vitest",
+      "run",
+      "tests/pamyatka.test.ts",
+      "--reporter=tree"
+    ]
+  },
+  {
+    "out": "img/tests.png",
+    "prompt": "npx vitest run",
+    "argv": [
+      "npx",
+      "vitest",
+      "run"
+    ]
+  }
+]
