@@ -5,6 +5,19 @@
 \setmonofont{DejaVu Sans Mono}[Scale=0.78]
 \usepackage[english,ukrainian]{babel}
 
+\newXeTeXintercharclass\CodeBreakClass
+\XeTeXcharclass`\+=\CodeBreakClass
+\XeTeXcharclass`\-=\CodeBreakClass
+\XeTeXcharclass`\*=\CodeBreakClass
+\XeTeXcharclass`\/=\CodeBreakClass
+\XeTeXcharclass`\==\CodeBreakClass
+\XeTeXcharclass`\,=\CodeBreakClass
+\XeTeXcharclass`\.=\CodeBreakClass
+\XeTeXcharclass`\_=\CodeBreakClass
+\XeTeXinterchartoks\CodeBreakClass 0={\penalty50\relax}
+\let\plaintexttt\texttt
+\renewcommand{\texttt}[1]{{\XeTeXinterchartokenstate=1\plaintexttt{#1}}}
+
 \usepackage[left=3cm,right=1.5cm,top=2cm,bottom=2cm]{geometry}
 \usepackage{setspace}
 \renewcommand{\normalsize}{\fontsize{14pt}{16.8pt}\selectfont}
@@ -12,6 +25,7 @@
 \usepackage{indentfirst}
 \setlength{\parindent}{1.25cm}
 \setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{3em}
 
 \usepackage{amsmath}
 \usepackage{graphicx}

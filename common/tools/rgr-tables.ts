@@ -31,7 +31,7 @@ const resultsTable = (study: Research, caption: string, label: string, limit = N
   const shown = ranked.filter(({ item, rank }) => rank <= limit || item === study.baseline);
   return [
     "\\begin{footnotesize}",
-    "\\begin{longtable}{|c|c|p{1.9cm}|c|c|c|c|c|p{6.3cm}|}",
+    "\\begin{longtable}{|c|c|p{1.9cm}|c|c|c|c|c|p{6.2cm}|}",
     `\\caption{${caption}}\\label{${label}} \\\\`,
     "\\hline",
     header,
