@@ -71,7 +71,7 @@ const leaders = [
 
 writeFileSync(
   resolve(reportDir, "results-main.tex"),
-  resultsTable(main, "Результати моделювання всіх форм виразу РГР ($P = 8$, кільце)", "tab:results") + "\n",
+  resultsTable(main, "Результати моделювання всіх форм досліджуваного виразу ($P = 8$, кільце)", "tab:results") + "\n",
 );
 writeFileSync(
   resolve(reportDir, "sweep-main.tex"),

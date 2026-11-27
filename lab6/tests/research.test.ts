@@ -52,7 +52,7 @@ describe("дослідження на моделі", () => {
     expect(result.best!.schedule.parallelTime).toBeLessThanOrEqual(result.baseline!.schedule.parallelTime);
   });
 
-  it("для виразу РГР асоціативна форма виграє в дерева ЛР2", () => {
+  it("для досліджуваного виразу асоціативна форма виграє в дерева ЛР2", () => {
     expect(result.baseline!.schedule.parallelTime).toBe(15);
     expect(result.best!.schedule.parallelTime).toBe(13);
     expect(result.best!.source).toBe(FormSource.Associative);
